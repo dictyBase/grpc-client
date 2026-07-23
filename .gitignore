@@ -6,3 +6,4 @@ coverage.out
 .beads/hooks/prepare-commit-msg
 grpc-client
 scratch
+.grepai/
