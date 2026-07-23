@@ -3,10 +3,10 @@ module github.com/dictyBase/grpc-client
 go 1.26.0
 
 require (
-	github.com/IBM/fp-go/v2 v2.3.3
+	github.com/IBM/fp-go/v2 v2.3.33
 	github.com/dictyBase/go-genproto v0.0.0-20250812211349-c01bdbe25058
 	github.com/stretchr/testify v1.11.1
-	github.com/urfave/cli/v3 v3.9.0
+	github.com/urfave/cli/v3 v3.9.1
 	google.golang.org/grpc v1.78.0
 	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af
 	k8s.io/api v0.36.1
